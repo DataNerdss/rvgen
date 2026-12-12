@@ -1,0 +1,5 @@
+"setting","rule","one_batch_share","mean_batches","max_batches","proposals_per_draw","mean_surplus"
+"Beta(2,2)","k = M r",0.55,1.7,5,1.503376,26.395
+"Beta(2,2)","k = 1.1 M r + 10",1,1,1,1.651,1008.37
+"Beta(8,8)","k = M r",0.545,1.735,6,3.150969,37.17
+"Beta(8,8)","k = 1.1 M r + 10",1,1,1,3.4573,1003.935

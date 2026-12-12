@@ -1,0 +1,45 @@
+
+> cat("Run date:", format(Sys.time()), "\n")
+Run date: 2026-12-04 15:43:10 
+
+> cat("Replications:", R_REPS, " Base seed:", BASE_SEED, "\n")
+Replications: 200  Base seed: 8670 
+
+> cat("CPU cores:", parallel::detectCores(), "\n")
+CPU cores: 16 
+
+> cat("Machine:", paste(Sys.info()[c("sysname", "release", "machine")], collapse = " "), "\n\n")
+Machine: Windows 10 x64 x86-64 
+
+
+> print(utils::sessionInfo())
+R version 4.6.1 (2026-06-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 22631)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=English_United States.utf8 
+[2] LC_CTYPE=English_United States.utf8   
+[3] LC_MONETARY=English_United States.utf8
+[4] LC_NUMERIC=C                          
+[5] LC_TIME=English_United States.utf8    
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] rvgen_1.0.0
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.6.1    fastmap_1.2.0     cli_3.6.6         parallel_4.6.1   
+ [5] htmltools_0.5.9   tools_4.6.1       otel_0.2.0        rstudioapi_0.19.0
+ [9] yaml_2.3.12       remotes_2.5.0     rmarkdown_2.32    knitr_1.52       
+[13] digest_0.6.39     xfun_0.60         rlang_1.3.0       evaluate_1.0.5   
+
+> sink()
